@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+  <head>
+    <title>project</title>
+  </head>
+  <body>
+    <h1>image</h1>
+
+    <main>
+      <form>
+        <div>
+          <label for="username">name</label>
+          <input type="text" name="name" id="name" required />
+        </div>
+        <div>
+          <label for="email">email</label>
+          <input type="email" name="email" id="email" required />
+        </div>
+        <div>
+          <label for="password">passwword</label>
+          <input type="password" name="password" id="password" required />
+        </div>
+        <div>
+          <label for="confirmpassword">confirmpassword</label>
+          <input
+            type="password"
+            name="confirmpassword"
+            id="confirmpassword"
+            required
+          />
+        </div>
+        <div>
+          <input type="radio" name="major" id="cis" value="cis" />
+          <label for="cis">cis</label>
+          <br />
+          <input type="radio" name="major" id="bit" value="bit" />
+          <label for="bit">bit</label>
+          <input type="radio" name="major" id="cys" value="cys" />
+          <label for="cys">cys</label>
+        </div>
+        <div>
+          <label for="country">country</label>
+          <select name="country" id="country">
+            <option>jordan</option>
+            <option>iraq</option>
+            <option>lebanon</option>
+          </select>
+        </div>
+        <div>
+          <label for="courses">courses</label>
+          <input type="checkbox" name="courses" id="courses" />
+        </div>
+        <div>
+          <label for="date">birthdate</label>
+          <input type="date" name="birthdate" id="birthdate" />
+        </div>
+        <section>
+          <table>
+            <thead>
+              <tr>
+                <th colspan="2">name</th>
+                <th colspan="2">email</th>
+                <th colspan="2">age</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="2">Hamza</td>
+                <td rowspan="2">hamza@gmail.com</td>
+                <td rowspan="2">22</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <button>sumbit</button>
+      </form>
+    </main>
+  </body>
+</html>
