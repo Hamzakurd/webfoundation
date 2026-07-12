@@ -1,0 +1,40 @@
+header{
+    background: rgb(207, 89, 89);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.nav-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.logo{
+    color: white;
+    font-size: 20px;
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+
+}
+.nav-links li {
+    list-style-type: none
+}
+.hero {
+    position: relative;
+}
+.hero img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+.hero p {
+    
+}

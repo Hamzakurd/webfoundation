@@ -1,0 +1,77 @@
+.header{
+            background-color: tomato;
+            color: white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            align-items: center;
+            width: 100%;
+            padding: 10px;
+            text-align: center;
+}
+.header1{
+    text-align: center;
+}
+nav{
+            font-size: 30px;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+            padding: 10px;
+}
+a{
+            text-decoration: none;
+            color: black;
+}
+.display-rooms{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}       
+.card-room{
+    border: 1px solid black;
+    padding: 3px;
+    border-radius: 10px;
+    width: 15em;
+    box-shadow: 0 4px 12px rgb(63, 18, 25);
+    transition: transform 0.3s ease;
+    
+}
+.card-room:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 12px rgb(238, 4, 43);
+}
+.card-room-title{
+    color: blueviolet;
+    font-weight: bolder;
+    text-align: center;
+}
+.card-room-image img{
+    width: 13em;
+    height: 13em;
+    border-radius: 10px;
+}
+.card-room-info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.card-room-buttons{
+    text-align: center;
+    margin: 20px;
+}
+.card-room-button{
+    background-color: burlywood;
+    color: cadetblue;
+    border-radius: 10px;
+    width: 12em;
+    padding: 5px;
+}
+.card-room-button:hover{
+    background-color: rgb(148, 91, 16);
+}
